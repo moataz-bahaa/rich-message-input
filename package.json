@@ -30,8 +30,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsup && node scripts/copy-css.mjs",
-    "dev": "vite docs",
+    "build": "node init && tsup && node scripts/copy-css.mjs",
+    "dev": "node init && vite docs",
     "typecheck": "tsc --noEmit",
     "test": "node scripts/smoke.mjs",
     "prepublishOnly": "npm run typecheck && npm run build",
@@ -50,7 +50,8 @@
     "@tiptap/pm": "^3.0.0",
     "@tiptap/react": "^3.0.0",
     "@tiptap/starter-kit": "^3.0.0",
-    "@tiptap/suggestion": "^3.0.0"
+    "@tiptap/suggestion": "^3.0.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
@@ -70,7 +71,7 @@
     "type": "git",
     "url": "git+https://github.com/moataz-bahaa/rich-message-input.git"
   },
-  "homepage": "https:/moataz-bahaa.github.io/rich-message-input/",
+  "homepage": "https://moataz-bahaa.github.io/rich-message-input/",
   "bugs": {
     "url": "https://github.com/moataz-bahaa/rich-message-input/issues"
   },
